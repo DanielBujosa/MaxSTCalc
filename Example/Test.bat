@@ -1,0 +1,1 @@
+START /W MaxSTCalc.exe 0
